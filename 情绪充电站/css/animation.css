@@ -1,0 +1,376 @@
+/* 背景元素动画 */
+@keyframes float {
+    0% {
+        transform: translateY(0) translateX(0);
+    }
+    50% {
+        transform: translateY(-20px) translateX(10px);
+    }
+    100% {
+        transform: translateY(0) translateX(0);
+    }
+}
+
+@keyframes floatReverse {
+    0% {
+        transform: translateY(0) translateX(0);
+    }
+    50% {
+        transform: translateY(20px) translateX(-10px);
+    }
+    100% {
+        transform: translateY(0) translateX(0);
+    }
+}
+
+.cloud-1 {
+    animation: float 20s ease-in-out infinite;
+}
+
+.cloud-2 {
+    animation: floatReverse 25s ease-in-out infinite;
+}
+
+.cloud-3 {
+    animation: float 30s ease-in-out infinite;
+}
+
+.bubble-1 {
+    animation: float 15s ease-in-out infinite;
+}
+
+.bubble-2 {
+    animation: floatReverse 18s ease-in-out infinite;
+}
+
+.bubble-3 {
+    animation: float 22s ease-in-out infinite;
+}
+
+/* 页面切换动画 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page.active {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* 按钮交互动画 */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(245, 206, 220, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(245, 206, 220, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(245, 206, 220, 0);
+    }
+}
+
+.entrance-card:active {
+    animation: pulse 0.6s ease;
+}
+
+/* 卡片悬停动画 */
+@keyframes shadowGrow {
+    from {
+        box-shadow: 0 0 0 rgba(0, 0, 0, 0.1);
+    }
+    to {
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+}
+
+/* 已移除quote-card相关样式 */
+
+/* 工具选择动画 */
+@keyframes toolSelect {
+    0% {
+        transform: scale(0.95);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.tool-btn.active,
+ .color.active {
+     animation: toolSelect 0.3s ease;
+ }
+
+/* 情绪小贴士展开动画 */
+@keyframes slideDown {
+    from {
+        max-height: 0;
+        opacity: 0;
+    }
+    to {
+        max-height: 300px;
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        max-height: 300px;
+        opacity: 1;
+    }
+    to {
+        max-height: 0;
+        opacity: 0;
+    }
+}
+
+.tips-content {
+    overflow: hidden;
+    max-height: 0;
+}
+
+.tips-content.expanded {
+    animation: slideDown 0.3s ease forwards;
+}
+
+.tips-content.collapsed {
+    animation: slideUp 0.3s ease forwards;
+}
+
+/* 水波纹动画 */
+@keyframes ripple {
+    from {
+        transform: scale(0);
+        opacity: 1;
+    }
+    to {
+        transform: scale(1);
+        opacity: 0;
+    }
+}
+
+/* 粒子动画 */
+@keyframes particleFall {
+    from {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* 渐变块动画 */
+@keyframes gradientSpread {
+    from {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+    to {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+/* 清空画布动画 */
+@keyframes fadeToWhite {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+.canvas-clearing {
+    animation: fadeToWhite 0.5s ease forwards;
+}
+
+/* 模态框动画 */
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+
+/* 标签切换动画 */
+@keyframes tagActive {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.tag-btn.active,
+.scene-btn.active {
+    animation: tagActive 0.3s ease;
+}
+
+/* 按钮点击反馈 */
+@keyframes buttonClick {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(0.95);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+button:active {
+    animation: buttonClick 0.2s ease;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* 输入框焦点动画 */
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #a9c6d9 !important;
+    box-shadow: 0 0 0 3px rgba(169, 198, 217, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* 气泡浮动效果优化 */
+@keyframes bubbleFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+    50% {
+        transform: translateY(0) rotate(0deg);
+    }
+    75% {
+        transform: translateY(15px) rotate(-5deg);
+    }
+}
+
+.bubble {
+    animation: bubbleFloat 15s ease-in-out infinite;
+}
+
+.bubble-2 {
+    animation-delay: 2s;
+}
+
+.bubble-3 {
+    animation-delay: 4s;
+}
+
+/* 心跳动画 */
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+    14% {
+        transform: scale(1.2);
+    }
+    28% {
+        transform: scale(1);
+    }
+    42% {
+        transform: scale(1.2);
+    }
+    70% {
+        transform: scale(1);
+    }
+}
+
+.like-btn.liked {
+    animation: heartbeat 0.6s ease;
+}
+
+/* 星星闪烁动画 */
+@keyframes starTwinkle {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: scale(1.1);
+    }
+}
+
+.favorite-btn.favorited {
+    animation: starTwinkle 0.5s ease;
+}
+
+/* 提示文字淡入动画 */
+
+
+/* 卡片生成动画 */
+@keyframes cardCreate {
+    from {
+        opacity: 0;
+        transform: scale(0.8) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* 已移除quote-card相关样式 */
+
+/* 场景切换动画 */
+@keyframes sceneTransition {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+#relax-canvas {
+    animation: sceneTransition 0.5s ease;
+}

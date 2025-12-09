@@ -1,0 +1,58 @@
+/* 纯CSS图标样式 */
+
+/* 视觉解压墙图标 */
+.relaxwall-icon::before {
+    content: '🌈';
+    font-size: 48px;
+    display: block;
+}
+
+/* 涂鸦治愈板图标 */
+.doodle-icon::before {
+    content: '🎨';
+    font-size: 48px;
+    display: block;
+}
+
+/* 温暖能量站图标 */
+.charging-icon::before {
+    content: '⚡';
+    font-size: 48px;
+    display: block;
+}
+
+/* 放松小游戏图标 */
+.games-icon::before {
+    content: '🎮';
+    font-size: 48px;
+    display: block;
+}
+
+
+
+/* 工具图标 */
+.tool-icon {
+    position: relative;
+}
+
+/* 软边画笔图标 */
+.brush-icon::before {
+    content: '🖌️';
+    font-size: 16px;
+}
+
+/* 橡皮擦图标 */
+.eraser-icon::before {
+    content: '🧽';
+    font-size: 16px;
+}
+
+/* 修复入口卡片的图标显示 */
+.entrance-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+}
